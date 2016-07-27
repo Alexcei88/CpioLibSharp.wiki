@@ -10,7 +10,7 @@ The library allows to extract files from a file of cpio archive format.
         stream.Extract(destBinFolder);
     }
 
-Class `CPIOFileStream `has a constructor that takes input file name in cpio format. Method `Extract` saves data from input file to destinition folder.
+Class `CPIOFileStream `has a constructor that takes input file name. Method `Extract` saves data from input file to destinition folder.
 
 
 
