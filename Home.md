@@ -1,6 +1,6 @@
 #Home
 
-The library allows to extract files from a file of cpio archive format.
+The library allows to extract files from the archive file of cpio format.
 
 ###Example
 
