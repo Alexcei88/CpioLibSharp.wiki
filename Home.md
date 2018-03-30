@@ -1,8 +1,8 @@
-#Home
+# Home
 
 The library allows to extract files from the archive file of cpio format.
 
-###Example
+### Example
 
     using (var stream = new CPIOFileStream("exampleBin.cpio"))
     {
